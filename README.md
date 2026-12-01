@@ -2,7 +2,7 @@
 
 **Front-end developer · game maker · teacher** in Tbilisi, Georgia.
 
-I build fast, responsive web apps with React, and when a lesson needs a tool that doesn't exist yet, I build that too. I've taught 100+ kids and teens HTML, CSS, JavaScript, React, Scratch and Godot at Kepler Academy, and I manage a 60+ person team at Evolution Georgia. At night I make games in Godot as **Hallo Creep**.
+I build fast, responsive web apps with React, and when a lesson needs a tool that doesn't exist yet, I build that too. I've taught 100+ kids and teens HTML, CSS, JavaScript, React, Scratch and Godot at Kepler Academy, and I manage a 60+ person team at Evolution Georgia. At night I make games in Godot.
 
 **Open to front-end roles.**
 
